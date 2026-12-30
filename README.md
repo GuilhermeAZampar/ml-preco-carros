@@ -29,9 +29,4 @@ Resposta:{
   "preco_estimado": 32220.26
 }
 AutorGuilherme Alves Zampar — GitHub
-Depois de salvar o `README.md` na raiz do projeto, é só subir pro GitHub:
 
-```bash
-git add README.md
-git commit -m "docs: adiciona README.md"
-git push
