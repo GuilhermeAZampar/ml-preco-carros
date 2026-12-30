@@ -28,5 +28,5 @@ EndpointPOST /previsaoEntrada (JSON):{
 Resposta:{
   "preco_estimado": 32220.26
 }
-AutorGuilherme Alves Zampar — GitHub
+Autor Guilherme Alves Zampar — GitHub
 
